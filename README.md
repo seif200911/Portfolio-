@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=ENG-Seif&label=visitors&color=blue&style=flat" alt="visitors" />
+  <img src="https://komarev.com/ghpvc/?username=seif200911&label=visitors&color=blue&style=flat" alt="visitors" />
 </p>
 
 <p align="center">
@@ -18,8 +18,8 @@
 
 <h3 align="center">📫 Connect with me:</h3>
 <p align="center">
-  <a href="https://github.com/ENG-Seif">
-    <img src="https://img.shields.io/github/followers/ENG-Seif?label=Followers&style=social" alt="GitHub followers"/>
+  <a href="https://github.com/seif200911">
+    <img src="https://img.shields.io/github/followers/seif200911?label=Followers&style=social" alt="GitHub followers"/>
   </a>
   <a href="mailto:seifeldinshalaby@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-seifeldinshalaby@gmail.com-ea4335?style=flat&logo=gmail&logoColor=white" alt="Gmail"/>
@@ -100,22 +100,22 @@
 ### 📊 GitHub Analytics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ENG-Seif&show_icons=true&theme=dracula" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api?username=seif200911&show_icons=true&theme=dracula" alt="GitHub Stats" />
 </p>
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ENG-Seif&layout=compact&theme=dracula" alt="Top Languages" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=seif200911&layout=compact&theme=dracula" alt="Top Languages" />
 </p>
 
 ### 🏆 GitHub Trophies
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=ENG-Seif&theme=dracula" alt="GitHub Trophies" />
+  <img src="https://github-profile-trophy.vercel.app/?username=seif200911&theme=dracula" alt="GitHub Trophies" />
 </p>
 
 ### 📈 Contribution Graph
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ENG-Seif&theme=dracula" alt="Contribution Graph" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=seif200911&theme=dracula" alt="Contribution Graph" />
 </p>
 
 ### 🗓️ Development Journey
