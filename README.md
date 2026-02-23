@@ -86,7 +86,6 @@
       <ul>
         <li><b><a href="#">What For Dinner</a></b>: Choose The Best Meal For Today <i>(HTML, JS, Bootstrap)</i></li>
         <li><b><a href="#">Profile To Ahmed Hassan</a></b>: Powerful Profile <i>(HTML, JS, Bootstrap, CSS)</i></li>
-        <li><b><a href="#">Smart Pill Dispenser</a></b>: Mobile app & rotating mechanism <i>(React, C#, .NET)</i></li>
       </ul>
     </td>
     <td width="40%" valign="top">
